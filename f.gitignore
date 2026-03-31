@@ -1,5 +1,6 @@
 model.pkl
 scaler.pkl
+RML2016.10a_dict.pkl
 rf_dataset.csv
 __pycache__/
 *.pyc
